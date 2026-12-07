@@ -52,19 +52,13 @@
     ]
   },
   {
-    "ClassPattern": "kate.kate",
+    "ClassPattern": "kwrite.kwrite",
     "PreferredPositions": [
       {
-        "Left": 1280,
-        "Top": 2494,
+        "Left": 2560,
+        "Top": 1786,
         "Width": 1280,
         "Height": 678
-      },
-      {
-        "Left": 3980,
-        "Top": 2734,
-        "Width": 1780,
-        "Height": 502
       }
     ]
   },
