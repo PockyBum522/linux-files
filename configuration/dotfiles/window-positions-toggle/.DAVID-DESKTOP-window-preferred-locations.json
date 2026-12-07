@@ -55,10 +55,10 @@
     "ClassPattern": "kwrite.kwrite",
     "PreferredPositions": [
       {
-        "Left": 2560,
-        "Top": 1786,
+        "Left": 2680,
+        "Top": 2534,
         "Width": 1280,
-        "Height": 678
+        "Height": 668
       }
     ]
   },
