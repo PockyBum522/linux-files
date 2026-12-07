@@ -50,7 +50,24 @@
         "Height": 502
       }
     ]
-  },  
+  },
+  {
+    "ClassPattern": "kate.kate",
+    "PreferredPositions": [
+      {
+        "Left": 1280,
+        "Top": 2494,
+        "Width": 1280,
+        "Height": 678
+      },
+      {
+        "Left": 3980,
+        "Top": 2734,
+        "Width": 1780,
+        "Height": 502
+      }
+    ]
+  },
   {
     "ClassPattern": "jetbrains-rider.jetbrains-rider",
     "PreferredPositions": [
