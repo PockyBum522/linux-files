@@ -419,6 +419,19 @@ apt install -y firefox-l10n-en
 #chown david /home/david/.config/Debauchee/Barrier.conf
 
 
+echo "### Installing .NET ###" ###############################################################################
+
+# Add microsoft repo
+wget https://packages.microsoft.com/config/debian/13/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
+rm packages-microsoft-prod.deb
+
+# Install .NET SDKs
+sudo apt-get update 
+sudo apt-get install -y dotnet-sdk-9.0
+sudo apt-get install -y dotnet-sdk-10.0
+sudo apt-get install -y dotnet-sdk-11.0
+
 echo "### Adding tmux config ###" ###############################################################################
 curl https://raw.githubusercontent.com/PockyBum522/linux-files/master/configuration/dotfiles/.tmux.conf > "$USER_HOME/.tmux.conf"
 
