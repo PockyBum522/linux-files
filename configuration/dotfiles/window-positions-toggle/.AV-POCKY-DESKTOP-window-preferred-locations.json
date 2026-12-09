@@ -1,44 +1,193 @@
 [
   {
-    "TitlePattern": "Title Pattern Dummy Window 01 Title",
-    "ClassPattern": "Class Pattern Dummy Window 01 Class",
-    "ExtraLeftOffset": 0,
-    "ExtraTopOffset": 0,
-    "LeftTopScalingMultiple": 2.0,
+    "ClassPattern": "seafile-applet.Seafile Client",
     "PreferredPositions": [
       {
-        "Left": 200,
-        "Top": 200,
-        "Width": 10,
-        "Height": 20
-      },
-      {
-        "Left": 400,
-        "Top": 400,
-        "Width": 10,
-        "Height": 20
+        "Left": 7508,
+        "Top": 1200,
+        "Width": 338,
+        "Height": 1045
       }
     ]
   },
   {
-    "TitlePattern": "Title Pattern Dummy Window 02 Title",
-    "ClassPattern": "Class Pattern Dummy Window 02 Class",
-    "ExtraLeftOffset": 0,
-    "ExtraTopOffset": 0,
-    "LeftTopScalingMultiple": 1.0,
+    "ClassPattern": "beeper.Beeper",
+    "ExtraLeftOffset": 10,
+    "ExtraTopOffset": 40,
     "PreferredPositions": [
       {
-        "Left": 200,
-        "Top": 200,
-        "Width": 10,
-        "Height": 20
+        "Left": 3622,
+        "Top": 1200,
+        "Width": 1400,
+        "Height": 938
+      }
+    ]
+  },  
+    {
+    "ClassPattern": "Navigator.firefox",
+    "PreferredPositions": [
+      {
+        "Left": 1920,
+        "Top": 0,
+        "Width": 1920,
+        "Height": 2090
       },
       {
-        "Left": 400,
-        "Top": 400,
-        "Width": 10,
-        "Height": 20
+        "Left": 4400,
+        "Top": 1080,
+        "Width": 1920,
+        "Height": 1000
+      }
+    ]
+  }, 
+    {
+    "ClassPattern": "jetbrains-clion.jetbrains-clion",
+    "PreferredPositions": [
+      {
+        "Left": 5757,
+        "Top": 1082,
+        "Width": 1920,
+        "Height": 2114
+      }
+    ]
+  },  
+  {
+    "ClassPattern": "JetBrains Toolbox.jetbrains-toolbox",
+    "PreferredPositions": [
+      {
+        "Left": 7240,
+        "Top": 2500,
+        "Width": 100,
+        "Height": 100
+      }
+    ]
+  },  
+  {
+    "ClassPattern": "xed.Xed",
+    "PreferredPositions": [
+      {
+        "Left": 0,
+        "Top": 2494,
+        "Width": 1280,
+        "Height": 678
+      },
+      {
+        "Left": 3980,
+        "Top": 2734,
+        "Width": 1780,
+        "Height": 502
+      }
+    ]
+  },
+  {
+    "ClassPattern": "kwrite.kwrite",
+    "PreferredPositions": [
+      {
+        "Left": 2680,
+        "Top": 2534,
+        "Width": 1280,
+        "Height": 668
+      }
+    ]
+  },
+  {
+    "ClassPattern": "jetbrains-rider.jetbrains-rider",
+    "PreferredPositions": [
+      {
+        "Left": 5760,
+        "Top": 1106,
+        "Width": 1919,
+        "Height": 2118
+      }
+    ]
+  },
+  {
+    "ClassPattern": "md.obsidian.obsidian.md.obsidian.Obsidian",
+    "PreferredPositions": [
+      {
+        "Left": 3330,
+        "Top": -8,
+        "Width": 1618,
+        "Height": 1080
+      }
+    ]
+  },
+  {
+    "ClassPattern": "spotify.Spotify",
+    "PreferredPositions": [
+      {
+        "Left": 3840,
+        "Top": 1,
+        "Width": 1820,
+        "Height": 1110
+      }
+    ]
+  },   
+  {
+    "ClassPattern": "nemo.Nemo",
+    "PreferredPositions": [
+      {
+        "Left": 600,
+        "Top": 1786,
+        "Width": 1320,
+        "Height": 678
+      }
+    ]
+  },
+  {
+    "ClassPattern": "github desktop.GitHub Desktop",
+    "PreferredPositions": [
+      {
+        "Left": 2560,
+        "Top": 1080,
+        "Width": 1280,
+        "Height": 678
+      }
+    ]
+  },
+  {
+    "ClassPattern": "virt-manager.Virt-manager",
+    "PreferredPositions": [
+      {
+          "Left": 5240,
+          "Top": 1425,
+          "Width": 540,
+          "Height": 676
+      }
+    ]
+  },
+  {
+    "ClassPattern": "org.remmina.Remmina.org.remmina.Remmina",
+    "PreferredPositions": [
+      {
+        "Left": 4015,
+        "Top": 1264,
+        "Width": 3675,
+        "Height": 1976
+      }
+    ]
+  },
+  {
+    "ClassPattern": "kate.kate",
+    "PreferredPositions": [
+      {
+        "Left": 2569,
+        "Top": 2570,
+        "Width": 1281,
+        "Height": 670
+      }
+    ]
+  },
+  {
+    "ClassPattern": "org.gnome.Terminal.Gnome-terminal",
+    "PreferredPositions": [
+      {
+        "Left": 600,
+        "Top": 710,
+        "Width": 1320,
+        "Height": 678
       }
     ]
   }
+
 ]
