@@ -1,0 +1,44 @@
+[
+  {
+    "TitlePattern": "Title Pattern Dummy Window 01 Title",
+    "ClassPattern": "Class Pattern Dummy Window 01 Class",
+    "ExtraLeftOffset": 0,
+    "ExtraTopOffset": 0,
+    "LeftTopScalingMultiple": 2.0,
+    "PreferredPositions": [
+      {
+        "Left": 200,
+        "Top": 200,
+        "Width": 10,
+        "Height": 20
+      },
+      {
+        "Left": 400,
+        "Top": 400,
+        "Width": 10,
+        "Height": 20
+      }
+    ]
+  },
+  {
+    "TitlePattern": "Title Pattern Dummy Window 02 Title",
+    "ClassPattern": "Class Pattern Dummy Window 02 Class",
+    "ExtraLeftOffset": 0,
+    "ExtraTopOffset": 0,
+    "LeftTopScalingMultiple": 1.0,
+    "PreferredPositions": [
+      {
+        "Left": 200,
+        "Top": 200,
+        "Width": 10,
+        "Height": 20
+      },
+      {
+        "Left": 400,
+        "Top": 400,
+        "Width": 10,
+        "Height": 20
+      }
+    ]
+  }
+]
